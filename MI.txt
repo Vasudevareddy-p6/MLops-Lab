@@ -1,0 +1,27 @@
+<html>
+<title> Mumbai indians</title>
+
+<body>
+<h3> Squad 2027 </h3>
+<table>
+<tr>
+<th> s.no </th>
+<th> Name </th>
+<th> jersey number </th>
+<th> role </th>
+</tr>
+<tr>
+<th> 1 </th>
+<th> Rohith Sharma </th>
+<th> 45 </th>
+<th> captain </th>
+</tr>
+
+<tr>
+<th> 2 </th>
+<th> Jasprit Bhumrah </th>
+<th> 93 </th>
+<th> Vice captain
+</tr>
+
+</table>
